@@ -135,6 +135,7 @@ function updateItemsLeft(tasks) {
   itemsLeftSpan.textContent = `${activeCount} item${activeCount !== 1 ? 's' : ''} left`;
 }
 
+
 /**
  * Highlight the active filter button.
  * @param {string} activeFilter

@@ -102,6 +102,7 @@ dependencies = [
     { name = "python-dotenv" },
 ]
 
+
 [package.metadata]
 requires-dist = [
     { name = "groq", specifier = ">=0.31.0" },
