@@ -8,7 +8,7 @@ class File(BaseModel):
 
 
 class Plan(BaseModel):
-    name: str = Field(description="The name of app to be built")
+    name: str = Field(description="The name of app to be built") 
     description: str = Field(
         description="A oneline description of the app to be built, e.g. 'A web application for managing personal finances'")
     techstack: str = Field(
